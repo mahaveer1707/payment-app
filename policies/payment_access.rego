@@ -10,6 +10,6 @@ allow if {
 }
 
 allow if {
-    input.service == "payment-app"
+    input.service == "payment-app-V2"
     input.operation == "get_payment"
 }
