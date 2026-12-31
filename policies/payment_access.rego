@@ -5,11 +5,11 @@ import rego.v1
 default allow := false
 
 allow if {
-    input.service == "payment-app-V1"
+    input.service == "payment-app"
     input.operation == "initiate_payment"
 }
 
 allow if {
-    input.service == "payment-app-V2"
+    input.service == "payment-app"
     input.operation == "get_payment"
 }
